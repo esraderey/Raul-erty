@@ -1,0 +1,32 @@
+{
+  "name": "erty",
+  "version": "1.0.0",
+  "description": "Lightweight, self-hosted feedback collection platform. One script tag to collect user feedback, feature requests, and bug reports.",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test": "node --test tests/**/*.test.js"
+  },
+  "keywords": [
+    "feedback",
+    "widget",
+    "user-feedback",
+    "feature-requests",
+    "bug-reports",
+    "self-hosted",
+    "embeddable"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^11.7.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "nanoid": "^3.3.7",
+    "bcryptjs": "^2.4.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
